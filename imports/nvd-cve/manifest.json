@@ -1,10 +1,10 @@
 {
   "source": "nvd-cve",
   "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
-  "count": 188,
-  "skipped_existing": 12,
+  "count": 81,
+  "skipped_existing": 119,
   "window_days": 7,
   "limit": 200,
   "incremental": true,
-  "fetched_at": "2026-12-07"
+  "fetched_at": "2026-12-08"
 }
