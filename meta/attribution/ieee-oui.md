@@ -5,7 +5,7 @@
   - https://standards-oui.ieee.org/oui/oui.csv
   - https://standards-oui.ieee.org/oui28/mam.csv
   - https://standards-oui.ieee.org/oui36/oui36.csv
-- Entries: `53622` (MA-L 39944, MA-M 6548, MA-S 7133)
+- Entries: `54750` (MA-L 40680, MA-M 6729, MA-S 7344)
 - `2` prefix(es) are registered to more than one organisation in IEEE's
   own listings (e.g. the legacy `080030` shared by Network Research Corp, RMIT
   and CERN). Those rows list every claimant separated by ` | ` rather than
@@ -19,4 +19,4 @@
   therefore wrong for ~13,500 prefixes.
 - Terms: IEEE publishes these listings publicly for identification purposes.
   Attribute IEEE; do not imply IEEE endorsement.
-- Last importer run date: 2026-08-14
+- Last importer run date: 2026-12-13
