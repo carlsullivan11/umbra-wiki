@@ -10,4 +10,4 @@
   CVE has exactly one page.
 - Terms: NVD data is public domain (U.S. government work); NVD requests
   attribution and does not endorse derived products.
-- Last importer run date: 2026-12-12
+- Last importer run date: 2026-12-13
