@@ -1,11 +1,11 @@
 {
   "source": "cisa-kev",
   "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
-  "count": 1826,
-  "catalogVersion": "2026.12.11",
-  "dateReleased": "2026-12-11T20:18:40.5654Z",
-  "entries_with_cwe": 1651,
+  "count": 1828,
+  "catalogVersion": "2026.12.15",
+  "dateReleased": "2026-12-15T17:48:53.3599Z",
+  "entries_with_cwe": 1653,
   "entries_without_cwe": 175,
-  "cwe_links": 1788,
-  "fetched_at": "2026-12-15"
+  "cwe_links": 1791,
+  "fetched_at": "2026-12-16"
 }
