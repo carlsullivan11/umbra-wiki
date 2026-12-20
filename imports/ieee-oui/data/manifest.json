@@ -5,14 +5,14 @@
     "MA-M": "https://standards-oui.ieee.org/oui28/mam.csv",
     "MA-S": "https://standards-oui.ieee.org/oui36/oui36.csv"
   },
-  "count": 54750,
+  "count": 54860,
   "by_registry": {
-    "MA-L": 40680,
-    "MA-M": 6729,
-    "MA-S": 7344
+    "MA-L": 40754,
+    "MA-M": 6750,
+    "MA-S": 7359
   },
   "shared_prefixes": 2,
   "format": "csv: prefix,bits,registry,vendor (sorted longest-prefix first)",
   "lookup_rule": "longest prefix wins (36 -> 28 -> 24 bits)",
-  "fetched_at": "2026-12-13"
+  "fetched_at": "2026-12-20"
 }
