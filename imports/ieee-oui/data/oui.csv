@@ -4301,9 +4301,11 @@ prefix,bits,registry,vendor
 8C1F64007,36,MA-S,"INTOWN CO., LTD."
 8C1F64009,36,MA-S,Converging Systems Inc.
 8C1F6400A,36,MA-S,TaskUnite Inc. (dba AMPAworks)
+8C1F6400B,36,MA-S,Optaric Inc
 8C1F6400C,36,MA-S,"Guan Show Technologe Co., Ltd."
 8C1F6400D,36,MA-S,T4I Sp. z o.o.
 8C1F6400E,36,MA-S,HAMAYAN TECHNOLOGY
+8C1F6400F,36,MA-S,Trust Marketing
 8C1F64011,36,MA-S,DEUTA-WERKE GmbH
 8C1F64014,36,MA-S,Cristal Controles Ltee
 8C1F64016,36,MA-S,Signtel Communications Pvt Ltd
@@ -4560,6 +4562,7 @@ prefix,bits,registry,vendor
 8C1F6415C,36,MA-S,TRON FUTURE TECH INC.
 8C1F6415D,36,MA-S,Nhoa Energy Srl
 8C1F6415E,36,MA-S,"Dynomotion, Inc"
+8C1F6415F,36,MA-S,"COBB Tuning Products, LLC"
 8C1F64162,36,MA-S,"Texas Space Communications, Inc"
 8C1F64164,36,MA-S,Revo - Tec GmbH
 8C1F64166,36,MA-S,Hikari Alphax Inc.
@@ -4703,6 +4706,7 @@ prefix,bits,registry,vendor
 8C1F64228,36,MA-S,"Shenzhen Chuanxin Micro Technology Co., Ltd"
 8C1F6422D,36,MA-S,KAYSONS ELECTRICALS PRIVATE LIMITED
 8C1F6422E,36,MA-S,Jide Car Rastreamento e Monitoramento LTDA
+8C1F6422F,36,MA-S,"Beijing Boolean Intelligence Technology Co., Ltd"
 8C1F64231,36,MA-S,"Shenzhen zhushida Technology lnformation Co.,Ltd"
 8C1F64232,36,MA-S,Monnit Corporation
 8C1F64233,36,MA-S,TCL OPERATIONS POLSKA SP. Z O.O.
@@ -5138,6 +5142,7 @@ prefix,bits,registry,vendor
 8C1F64466,36,MA-S,Intamsys Technology Co.Ltd
 8C1F6446A,36,MA-S,Pharsighted LLC
 8C1F6446B,36,MA-S,"PERSOL EXCEL HR PARTNERS CO., LTD."
+8C1F6446C,36,MA-S,Motsumi IOT
 8C1F6446D,36,MA-S,MB connect line GmbH
 8C1F6446E,36,MA-S,Optima Engineering INC.
 8C1F6446F,36,MA-S,inomatic GmbH
@@ -5370,7 +5375,7 @@ prefix,bits,registry,vendor
 8C1F645A1,36,MA-S,Breas Medical AB
 8C1F645A2,36,MA-S,"CMI, Inc."
 8C1F645A4,36,MA-S,DAVE SRL
-8C1F645A5,36,MA-S,Condor Elektronik Scharco GmbH
+8C1F645A5,36,MA-S,Scharco Elektronik GmbH
 8C1F645A6,36,MA-S,"Kinney Industries, Inc"
 8C1F645A7,36,MA-S,RCH SPA
 8C1F645A8,36,MA-S,VERSABYTE DATA SYSTEMS PVT LTD
@@ -5394,6 +5399,7 @@ prefix,bits,registry,vendor
 8C1F645BD,36,MA-S,MPT-Service project
 8C1F645BE,36,MA-S,Benchmark Electronics BV
 8C1F645BF,36,MA-S,SUS Corporation
+8C1F645C1,36,MA-S,CreevX
 8C1F645C3,36,MA-S,R3Vox Ltd
 8C1F645C4,36,MA-S,Cooltera Limited
 8C1F645C5,36,MA-S,Active Research Limited
@@ -5475,6 +5481,7 @@ prefix,bits,registry,vendor
 8C1F64625,36,MA-S,Stresstech OY
 8C1F64626,36,MA-S,CSIRO
 8C1F64627,36,MA-S,ibg Prüfcomputer GmbH
+8C1F6462A,36,MA-S,Mistral Solutions Pvt Ltd
 8C1F6462C,36,MA-S,"Hangzhou EasyXR Advanced Technology Co., Ltd."
 8C1F6462D,36,MA-S,Embeddded Plus Plus
 8C1F6462E,36,MA-S,ViewSonic Corp
@@ -5851,6 +5858,7 @@ prefix,bits,registry,vendor
 8C1F64814,36,MA-S,DTI SRL
 8C1F64816,36,MA-S,PalmSens BV
 8C1F64817,36,MA-S,nke marine electronics
+8C1F64818,36,MA-S,Carestream Dental LLC
 8C1F64819,36,MA-S,"WARECUBE, INC."
 8C1F6481A,36,MA-S,Gemini Electronics B.V.
 8C1F6481B,36,MA-S,Potter Electric Signal Co. LLC
@@ -6227,6 +6235,7 @@ prefix,bits,registry,vendor
 8C1F64A14,36,MA-S,UPLUSIT
 8C1F64A15,36,MA-S,See All AI Inc.
 8C1F64A17,36,MA-S,Pneumax Spa
+8C1F64A18,36,MA-S,SUNRICH TECHNOLOGY LIMITED
 8C1F64A19,36,MA-S,"Power Electronics Espana, S.L."
 8C1F64A1B,36,MA-S,Zilica Limited
 8C1F64A1C,36,MA-S,manageon
@@ -6388,6 +6397,7 @@ prefix,bits,registry,vendor
 8C1F64AEF,36,MA-S,Scenario Automation
 8C1F64AF0,36,MA-S,MinebeaMitsumi Inc.
 8C1F64AF1,36,MA-S,E-S-Tel
+8C1F64AF2,36,MA-S,hiSky SCS Ltd
 8C1F64AF3,36,MA-S,HY smart
 8C1F64AF4,36,MA-S,Nokia Bell Labs
 8C1F64AF5,36,MA-S,SANMINA ISRAEL MEDICAL SYSTEMS LTD
@@ -6844,6 +6854,7 @@ prefix,bits,registry,vendor
 8C1F64D3F,36,MA-S,Schnoor Industrieelektronik GmbH
 8C1F64D40,36,MA-S,Breas Medical AB
 8C1F64D42,36,MA-S,"YUYAMA MFG Co.,Ltd"
+8C1F64D43,36,MA-S,SecuEdge network technology private limited
 8C1F64D44,36,MA-S,Monarch Instrument
 8C1F64D46,36,MA-S,End 2 End Technologies
 8C1F64D48,36,MA-S,Private
@@ -7053,6 +7064,7 @@ prefix,bits,registry,vendor
 8C1F64E66,36,MA-S,ENLESS WIRELESS
 8C1F64E68,36,MA-S,LHA Systems (Pty) Ltd
 8C1F64E69,36,MA-S,FullohmKD
+8C1F64E6A,36,MA-S,Boutronic
 8C1F64E6B,36,MA-S,Terratel Technology s.r.o.
 8C1F64E6C,36,MA-S,Fuse Energy
 8C1F64E6E,36,MA-S,"HUMAN DGM. CO., LTD."
@@ -10516,6 +10528,8 @@ prefix,bits,registry,vendor
 743336C,28,MA-M,"Shenzhen Handheld-Wireless Technology Co., Ltd."
 743336D,28,MA-M,"ACTECK TECHNOLOGY Co., Ltd"
 743336E,28,MA-M,Ramon Space
+74546A5,28,MA-M,Logic S.r.l.
+74546AC,28,MA-M,Bonsai Enterprises Private Limited
 745BC50,28,MA-M,IRS Systementwicklung GmbH
 745BC51,28,MA-M,"Beijing Inspiry Technology Co., Ltd."
 745BC52,28,MA-M,"SIGLENT TECHNOLOGIES CO., LTD."
@@ -13273,12 +13287,21 @@ DC3643B,28,MA-M,nami.ai
 DC3643C,28,MA-M,Orlaco Products B.V.
 DC3643D,28,MA-M,"Hangzhou Huanyu Vision Technology Co., Ltd"
 DC3643E,28,MA-M,"Beijing L&S Lancom Platform Tech. Co., Ltd."
+DC39180,28,MA-M,"WUHAN ENVOVE INFORMATION TECHNOLOGY CO.,LTD"
 DC39181,28,MA-M,Spectrum Camera Solutions
 DC39182,28,MA-M,Chamsys Ltd
+DC39183,28,MA-M,astTECS Communications Private Limited
 DC39184,28,MA-M,DEBIX TECHNOLOGY INC
 DC39185,28,MA-M,TIKMANY TELESYSTEMS PVT LTD
+DC39186,28,MA-M,"MicroView OPTO-Electronic Co., Ltd"
+DC39187,28,MA-M,"CoolPoint Co., Ltd."
+DC39188,28,MA-M,SoulWorks LLC
 DC39189,28,MA-M,"Hexing Electrical Co.,Ltd."
+DC3918A,28,MA-M,Versa Controls Measurement Technologies Private Limited
+DC3918B,28,MA-M,"SHENZHEN CHUANGWEI ELECTRONIC APPLIANCE TECH CO., LTD."
 DC3918C,28,MA-M,"Yancheng Ruisuan Electronic Technology Co.,Ltd."
+DC3918D,28,MA-M,IOSS GmbH
+DC3918E,28,MA-M,"Shanghai Quality Intelligence Technology Co., Ltd."
 DC44270,28,MA-M,Suritel
 DC44271,28,MA-M,"Tesla,Inc."
 DC44272,28,MA-M,"Skywave Technology Co,.Ltd."
@@ -24391,6 +24414,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 0036FE,24,MA-L,SuperVision
 00376D,24,MA-L,"Murata Manufacturing Co., Ltd."
 0037B7,24,MA-L,Sagemcom Broadband SAS
+0037CC,24,MA-L,AltoBeam Inc.
 0038DF,24,MA-L,"Cisco Systems, Inc"
 003969,24,MA-L,Air-Weigh Incorporated
 003A7D,24,MA-L,"Cisco Systems, Inc"
@@ -25847,6 +25871,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 0092FA,24,MA-L,"SHENZHEN WISKY TECHNOLOGY CO.,LTD"
 009337,24,MA-L,Intel Corporate
 009363,24,MA-L,"Uni-Link Technology Co., Ltd."
+0093A2,24,MA-L,Maritime Infrastructure Partners
 0094A1,24,MA-L,F5 Inc.
 0094EC,24,MA-L,"Huawei Device Co., Ltd."
 009569,24,MA-L,"LSD Science and Technology Co.,Ltd."
@@ -26530,6 +26555,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 00CC3F,24,MA-L,"Universal Electronics, Inc."
 00CCFC,24,MA-L,"Cisco Systems, Inc"
 00CD90,24,MA-L,MAS Elektronik AG
+00CDE5,24,MA-L,Juniper Networks
 00CDFE,24,MA-L,"Apple, Inc."
 00CE30,24,MA-L,Express LUCK Industrial Ltd.
 00CE39,24,MA-L,"MeLE Technologies(Shenzhen)Co.,Ltd."
@@ -28356,6 +28382,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 0C756C,24,MA-L,"Anaren Microwave, Inc."
 0C75BD,24,MA-L,"Cisco Systems, Inc"
 0C75D2,24,MA-L,"Hangzhou Hikvision Digital Technology Co.,Ltd."
+0C7718,24,MA-L,AltoBeam Inc.
 0C771A,24,MA-L,"Apple, Inc."
 0C7955,24,MA-L,"Hui Zhou Gaoshengda Technology Co.,LTD"
 0C7A15,24,MA-L,Intel Corporate
@@ -28922,6 +28949,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 10A932,24,MA-L,"Beijing Cyber Cloud Technology Co. ,Ltd."
 10ABC9,24,MA-L,"Samsung Electronics Co.,Ltd"
 10AC64,24,MA-L,"HUAWEI TECHNOLOGIES CO.,LTD"
+10ACA5,24,MA-L,"Jiangxi Risound Electronics Co.,LTD"
 10AE60,24,MA-L,Amazon Technologies Inc.
 10AEA5,24,MA-L,Duskrise inc.
 10AF78,24,MA-L,"Shenzhen ATUE Technology Co., Ltd"
@@ -29130,6 +29158,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 141BA0,24,MA-L,"Apple, Inc."
 141BBD,24,MA-L,Volex Inc.
 141BF0,24,MA-L,Intellimedia Systems Ltd
+141D51,24,MA-L,OLANIX Inc.
 141F78,24,MA-L,"Samsung Electronics Co.,Ltd"
 141FBA,24,MA-L,IEEE Registration Authority
 142004,24,MA-L,zte corporation
@@ -29661,6 +29690,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 1861C7,24,MA-L,lemonbeat GmbH
 18622C,24,MA-L,Sagemcom Broadband SAS
 1862E4,24,MA-L,Texas Instruments
+186352,24,MA-L,Arista Networks
 186472,24,MA-L,Hewlett Packard Enterprise
 186571,24,MA-L,"Top Victory Electronics (Taiwan) Co., Ltd."
 186590,24,MA-L,"Apple, Inc."
@@ -30457,6 +30487,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 203D66,24,MA-L,Commscope
 203DB2,24,MA-L,"HUAWEI TECHNOLOGIES CO.,LTD"
 203DBD,24,MA-L,LG Innotek
+203F11,24,MA-L,eero inc.
 204005,24,MA-L,feno GmbH
 20406A,24,MA-L,"AMPAK Technology,Inc."
 20415A,24,MA-L,Smarteh d.o.o.
@@ -31245,10 +31276,12 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 281D21,24,MA-L,"IN ONE SMART TECHNOLOGY(H,K,)LIMITED"
 281DAA,24,MA-L,ASTI India Private Limited
 281DFB,24,MA-L,"HUAWEI TECHNOLOGIES CO.,LTD"
+281E6F,24,MA-L,EM Microelectronic
 281F81,24,MA-L,SOXAI Inc.
 28221E,24,MA-L,"HUAWEI TECHNOLOGIES CO.,LTD"
 282246,24,MA-L,"Beijing Sinoix Communication Co., LTD"
 282373,24,MA-L,Digita
+282399,24,MA-L,Zyxel Communications Corporation
 2823E2,24,MA-L,"Feitian Technologies Co., Ltd"
 2823F5,24,MA-L,"China Mobile (Hangzhou) Information Technology Co., Ltd."
 2824C9,24,MA-L,Amazon Technologies Inc.
@@ -31285,6 +31318,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 2834FF,24,MA-L,"Apple, Inc."
 28353A,24,MA-L,"HUAWEI TECHNOLOGIES CO.,LTD"
 283545,24,MA-L,"SHENZHEN CHUANGWEI-RGB ELECTRONICS CO.,LTD"
+283602,24,MA-L,"Terasys Co., Ltd."
 283613,24,MA-L,IEEE Registration Authority
 283638,24,MA-L,IEEE Registration Authority
 2836F0,24,MA-L,"Huawei Device Co., Ltd."
@@ -31777,6 +31811,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 2C4DDE,24,MA-L,TECNO MOBILE LIMITED
 2C4E7D,24,MA-L,Chunghua Intelligent Network Equipment Inc.
 2C4F52,24,MA-L,"Cisco Systems, Inc"
+2C4F8B,24,MA-L,GN A/S
 2C5089,24,MA-L,"Shenzhen Kaixuan Visual Technology Co.,Limited"
 2C52AF,24,MA-L,"HUAWEI TECHNOLOGIES CO.,LTD"
 2C532B,24,MA-L,TCT mobile ltd
@@ -31906,7 +31941,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 2C9EEC,24,MA-L,Jabil Circuit Penang
 2C9EFC,24,MA-L,CANON INC.
 2C9FFB,24,MA-L,WNC Corporation
-2CA02F,24,MA-L,Veroguard Systems Pty Ltd
+2CA02F,24,MA-L,"Keyek, Incorporated"
 2CA042,24,MA-L,"Huawei Device Co., Ltd."
 2CA157,24,MA-L,"acromate, Inc."
 2CA17D,24,MA-L,Commscope
@@ -32616,6 +32651,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 343DC4,24,MA-L,BUFFALO.INC
 343E25,24,MA-L,OHSUNG
 343EA4,24,MA-L,Ring LLC
+344086,24,MA-L,Silicon Laboratories
 3440B5,24,MA-L,IBM
 34415D,24,MA-L,Intel Corporate
 3441A8,24,MA-L,ER-Telecom
@@ -33280,6 +33316,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 38B12D,24,MA-L,Sonotronic Nagel GmbH
 38B14E,24,MA-L,IEEE Registration Authority
 38B19E,24,MA-L,IEEE Registration Authority
+38B1B6,24,MA-L,"Shanghai Yuxun Network Technology Co., Ltd."
 38B1DB,24,MA-L,"Hon Hai Precision Ind. Co.,Ltd."
 38B3F7,24,MA-L,"Huawei Device Co., Ltd."
 38B4D3,24,MA-L,BSH Hausgeräte GmbH
@@ -34357,6 +34394,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 442063,24,MA-L,AUMOVIO Germany GmbH
 44227C,24,MA-L,"HUAWEI TECHNOLOGIES CO.,LTD"
 442295,24,MA-L,China Mobile Iot Limited company
+4422AA,24,MA-L,Nokia
 4422BE,24,MA-L,rescuetrack GmbH
 4422F1,24,MA-L,"S.FAC, INC"
 44237C,24,MA-L,"Beijing Xiaomi Mobile Software Co., Ltd"
@@ -35318,6 +35356,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 4C56DF,24,MA-L,Targus US LLC
 4C5739,24,MA-L,"Samsung Electronics Co.,Ltd"
 4C57CA,24,MA-L,"Apple, Inc."
+4C5803,24,MA-L,NXP Semiconductors Taiwan Ltd.
 4C5A40,24,MA-L,CIG SHANGHAI CO LTD
 4C5BB3,24,MA-L,Silicon Laboratories
 4C5CDF,24,MA-L,ITEL MOBILE LIMITED
@@ -36029,6 +36068,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 50E9DF,24,MA-L,"Quectel Wireless Solutions Co.,Ltd."
 50EAD6,24,MA-L,"Apple, Inc."
 50EB1A,24,MA-L,Brocade Communications Systems LLC
+50EB40,24,MA-L,AMD
 50EB71,24,MA-L,Intel Corporate
 50EBF6,24,MA-L,ASUSTek COMPUTER INC.
 50EC50,24,MA-L,"Beijing Xiaomi Mobile Software Co., Ltd"
@@ -36327,6 +36367,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 549359,24,MA-L,"SHENZHEN TWOWING TECHNOLOGIES CO.,LTD."
 549478,24,MA-L,Silvershore Technology Partners
 5496CB,24,MA-L,AMPAK Technology Inc.
+549729,24,MA-L,"MOZ-SOURCE,SA"
 549963,24,MA-L,"Apple, Inc."
 549A11,24,MA-L,IEEE Registration Authority
 549A16,24,MA-L,"Uzushio Electric Co.,Ltd."
@@ -36655,6 +36696,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 5869F9,24,MA-L,Fusion Transactive Ltd.
 586AB1,24,MA-L,"Hangzhou H3C Technologies Co., Limited"
 586B14,24,MA-L,"Apple, Inc."
+586B45,24,MA-L,Silicon Laboratories
 586C25,24,MA-L,Intel Corporate
 586D0C,24,MA-L,Hewlett Packard Enterprise
 586D67,24,MA-L,Intel Corporate
@@ -37811,6 +37853,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 641225,24,MA-L,"Cisco Systems, Inc"
 641236,24,MA-L,Vantiva USA LLC
 641269,24,MA-L,Commscope
+6412AA,24,MA-L,"Fiberhome Telecommunication Technologies Co.,LTD"
 641331,24,MA-L,Bosch Car Multimedia (Wuhu) Co. Ltd.
 64135A,24,MA-L,Itectra A/S
 64136C,24,MA-L,zte corporation
@@ -39353,6 +39396,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 709383,24,MA-L,"Intelligent Optical Network High Tech CO.,LTD."
 7093C1,24,MA-L,eero inc.
 7093F8,24,MA-L,"Space Monkey, Inc."
+7095A7,24,MA-L,Zhanwang
 709620,24,MA-L,Hewlett Packard Enterprise
 709684,24,MA-L,"Apple, Inc."
 709741,24,MA-L,Arcadyan Corporation
@@ -39494,6 +39538,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 70ECE4,24,MA-L,"Apple, Inc."
 70EDFA,24,MA-L,imperix Ltd
 70EE50,24,MA-L,Netatmo
+70EE86,24,MA-L,eero inc.
 70EEA3,24,MA-L,"Eoptolink Technology Inc. Ltd,"
 70EF00,24,MA-L,"Apple, Inc."
 70F087,24,MA-L,"Apple, Inc."
@@ -39674,6 +39719,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 745327,24,MA-L,"COMMSEN CO., LIMITED"
 7453A8,24,MA-L,ACL Airshop BV
 745427,24,MA-L,"SHENZHEN FAST TECHNOLOGIES CO.,LTD"
+74546A,24,MA-L,IEEE Registration Authority
 74546B,24,MA-L,"hangzhou zhiyi communication co., ltd"
 74547D,24,MA-L,Cisco SPVTG
 745612,24,MA-L,Commscope
@@ -40232,6 +40278,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 7871BA,24,MA-L,Silicon Laboratories
 78725D,24,MA-L,"Cisco Systems, Inc"
 787264,24,MA-L,IEEE Registration Authority
+78736B,24,MA-L,NXP Semiconductors Taiwan Ltd.
 787462,24,MA-L,Intel Corporate
 78753E,24,MA-L,"Apple, Inc."
 787689,24,MA-L,eero inc.
@@ -42021,6 +42068,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 887033,24,MA-L,Hangzhou Silan Microelectronic Inc
 88708C,24,MA-L,Lenovo Mobile Communication Technology Ltd.
 8870EF,24,MA-L,"SC Professional Trading Co., Ltd."
+887170,24,MA-L,Arista Networks
 8871B1,24,MA-L,Commscope
 8871E5,24,MA-L,Amazon Technologies Inc.
 887384,24,MA-L,Toshiba
@@ -43029,7 +43077,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 90ADF7,24,MA-L,"vivo Mobile Communication Co., Ltd."
 90ADFC,24,MA-L,"Telechips, Inc."
 90AE1B,24,MA-L,"TP-LINK TECHNOLOGIES CO.,LTD."
-90AF59,24,MA-L,Choice IT Global LLC
+90AF59,24,MA-L,DataLight Optics
 90AFD1,24,MA-L,"netKTI Co., Ltd"
 90B021,24,MA-L,Intel Corporate
 90B0ED,24,MA-L,"Apple, Inc."
@@ -43748,7 +43796,7 @@ FCE498E,28,MA-M,TIH Microelectronics Technology Co. Ltd.
 98415C,24,MA-L,"Nintendo Co.,Ltd"
 984246,24,MA-L,"SOL INDUSTRY PTE., LTD"
 984265,24,MA-L,Sagemcom Broadband SAS
-9842AB,24,MA-L,GN Hearing A/S
+9842AB,24,MA-L,GN A/S
 9842F5,24,MA-L,"Apple, Inc."
 9843DA,24,MA-L,INTERTECH
 9843FA,24,MA-L,Intel Corporate
@@ -45263,6 +45311,7 @@ A4C74B,24,MA-L,"Huawei Device Co., Ltd."
 A4C788,24,MA-L,Xiaomi Communications Co Ltd
 A4C7DE,24,MA-L,"Cambridge Industries(Group) Co.,Ltd."
 A4C7F6,24,MA-L,"Extreme Networks, Inc."
+A4C892,24,MA-L,"GD Midea Air-Conditioning Equipment Co.,Ltd."
 A4C939,24,MA-L,"GUANGDONG OPPO MOBILE TELECOMMUNICATIONS CORP.,LTD"
 A4CAA0,24,MA-L,"HUAWEI TECHNOLOGIES CO.,LTD"
 A4CB8F,24,MA-L,Espressif Inc.
@@ -45635,7 +45684,7 @@ A8A5E2,24,MA-L,MSF-Vathauer Antriebstechnik GmbH & Co KG
 A8A648,24,MA-L,"Qingdao Hisense Communications Co.,Ltd."
 A8A668,24,MA-L,zte corporation
 A8A795,24,MA-L,"Hon Hai Precision Ind. Co.,Ltd."
-A8A913,24,MA-L,GN Hearing A/S
+A8A913,24,MA-L,GN A/S
 A8AA7C,24,MA-L,"Huawei Device Co., Ltd."
 A8AB18,24,MA-L,Tuya Smart Inc.
 A8ABB5,24,MA-L,"Apple, Inc."
@@ -46723,6 +46772,7 @@ B42330,24,MA-L,Itron Inc
 B423A2,24,MA-L,"Google, Inc."
 B424E7,24,MA-L,"Codetek Technology Co.,Ltd"
 B4265D,24,MA-L,Taicang T&W Electronics
+B4279B,24,MA-L,"Beijing Xiaomi Electronics Co.,Ltd"
 B42802,24,MA-L,Intel Corporate
 B42875,24,MA-L,Futecho Solutions Private Limited
 B428F1,24,MA-L,"E-Prime Co., Ltd."
@@ -46839,6 +46889,7 @@ B46E10,24,MA-L,"vivo Mobile Communication Co., Ltd."
 B46F2D,24,MA-L,Wahoo Fitness
 B46F78,24,MA-L,ACCTON TECHNOLOGY CORPORATION
 B47064,24,MA-L,"Samsung Electronics Co.,Ltd"
+B4717E,24,MA-L,"Hangzhou Hikvision Digital Technology Co.,Ltd."
 B472D4,24,MA-L,zte corporation
 B47356,24,MA-L,"Hangzhou Treebear Networking Co., Ltd."
 B47443,24,MA-L,"Samsung Electronics Co.,Ltd"
@@ -47414,6 +47465,7 @@ B8CB29,24,MA-L,Dell Inc.
 B8CB93,24,MA-L,IC BOSS.COM TECH INC
 B8CC38,24,MA-L,"Shenzhen Yinwang Intelligent Technologies Co., Ltd."
 B8CC5F,24,MA-L,"Shenzhen iComm Semiconductor CO.,LTD"
+B8CCCC,24,MA-L,"Shanghai Xinjingwei Intelligent Technology Co., Ltd."
 B8CD2B,24,MA-L,eero inc.
 B8CD58,24,MA-L,"Shenzhen SuperElectron Technology Co.,Ltd."
 B8CD93,24,MA-L,"Penetek, Inc"
@@ -47585,6 +47637,7 @@ BC26C7,24,MA-L,"Cisco Systems, Inc"
 BC277A,24,MA-L,"Samsung Electronics Co.,Ltd"
 BC282C,24,MA-L,e-Smart Systems Pvt. Ltd
 BC2846,24,MA-L,NextBIT Computing Pvt. Ltd.
+BC289B,24,MA-L,Vehere Technologies
 BC28D6,24,MA-L,Rowley Associates Limited
 BC2978,24,MA-L,Prama Hikvision India Private Limited
 BC2A33,24,MA-L,"Quectel Wireless Solutions Co.,Ltd."
@@ -48448,6 +48501,7 @@ C436C0,24,MA-L,BUFFALO.INC
 C436DA,24,MA-L,Rusteletech Ltd.
 C43772,24,MA-L,Virtuozzo International GmbH
 C43875,24,MA-L,"Sonos, Inc."
+C43884,24,MA-L,Nokia
 C438D3,24,MA-L,"TAGATEC CO.,LTD"
 C4393A,24,MA-L,SMC Networks Inc
 C43960,24,MA-L,"GD Midea Air-Conditioning Equipment Co.,Ltd."
@@ -49478,7 +49532,7 @@ CC874A,24,MA-L,Nokia
 CC8826,24,MA-L,LG Innotek
 CC88C7,24,MA-L,Hewlett Packard Enterprise
 CC895E,24,MA-L,"HUAWEI TECHNOLOGIES CO.,LTD"
-CC896C,24,MA-L,GN Hearing A/S
+CC896C,24,MA-L,GN A/S
 CC89FD,24,MA-L,Nokia Corporation
 CC8A84,24,MA-L,"Huawei Device Co., Ltd."
 CC8C17,24,MA-L,ITEL MOBILE LIMITED
@@ -50037,6 +50091,7 @@ D0DAD7,24,MA-L,"Apple, Inc."
 D0DB32,24,MA-L,Nokia Corporation
 D0DBB7,24,MA-L,Casa Systems
 D0DC2C,24,MA-L,"Cisco Systems, Inc"
+D0DC38,24,MA-L,"Nintendo Co.,Ltd"
 D0DD49,24,MA-L,Juniper Networks
 D0DD7C,24,MA-L,zte corporation
 D0DF9A,24,MA-L,Liteon Technology Corporation
@@ -51113,6 +51168,7 @@ DC4517,24,MA-L,Commscope
 DC4546,24,MA-L,Intel Corporate
 DC45B8,24,MA-L,"Apple, Inc."
 DC4628,24,MA-L,Intel Corporate
+DC47C8,24,MA-L,"Fiberhome Telecommunication Technologies Co.,LTD"
 DC48B2,24,MA-L,Baraja Pty. Ltd.
 DC4965,24,MA-L,DASAN Newtork Solutions
 DC49C9,24,MA-L,CASCO SIGNAL LTD
@@ -51370,6 +51426,7 @@ DCE533,24,MA-L,IEEE Registration Authority
 DCE541,24,MA-L,"Apple, Inc."
 DCE55B,24,MA-L,"Google, Inc."
 DCE578,24,MA-L,Experimental Factory of Scientific Engineering and Special Design Department
+DCE580,24,MA-L,Juniper Networks
 DCE5D8,24,MA-L,zte corporation
 DCE650,24,MA-L,"Extreme Networks, Inc."
 DCE71C,24,MA-L,AUG Elektronik GmbH
@@ -51559,6 +51616,7 @@ E0508B,24,MA-L,"Zhejiang Dahua Technology Co., Ltd."
 E05124,24,MA-L,NXP Semiconductors
 E05163,24,MA-L,Arcadyan Corporation
 E051D8,24,MA-L,China Dragon Technology Limited
+E0522E,24,MA-L,EM Microelectronic
 E0553D,24,MA-L,Cisco Meraki
 E05597,24,MA-L,Emergent Vision Technologies Inc.
 E05689,24,MA-L,Lootom Telcovideo Network (Wuxi) Co Ltd
@@ -54174,6 +54232,7 @@ F86FB0,24,MA-L,"TP-LINK TECHNOLOGIES CO.,LTD."
 F86FC1,24,MA-L,"Apple, Inc."
 F86FDE,24,MA-L,"Shenzhen Goodix Technology Co.,Ltd."
 F8710C,24,MA-L,Xiaomi Communications Co Ltd
+F8716A,24,MA-L,"Fiberhome Telecommunication Technologies Co.,LTD"
 F871A6,24,MA-L,"Apple, Inc."
 F871FE,24,MA-L,"The Goldman Sachs Group, Inc."
 F872EA,24,MA-L,"Cisco Systems, Inc"
