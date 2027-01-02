@@ -1,6 +1,6 @@
 ---
 slug: weakness/CWE-22
-title: "CWE-22 — Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')"
+title: "CWE-22 — Improper Limitation of a Pathname to a Restricted Directory"
 page_type: weakness
 tags: [cwe, weakness, mitre]
 cwe_ids: [CWE-22]
@@ -8,14 +8,14 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-22
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product uses external input to construct a pathname that is intended to identify a file or directory that is located underneath a restricted parent directory, but the product does not properly neu"
 sources:
   - name: MITRE CWE
     url: https://cwe.mitre.org/data/definitions/22.html
 ---
 
-# CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')
+# CWE-22: Improper Limitation of a Pathname to a Restricted Directory
 
 **MITRE CWE weakness**
 

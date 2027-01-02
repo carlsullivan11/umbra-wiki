@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-12
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "An ASP .NET application must enable custom error pages in order to prevent attackers from mining information from the framework's built-in responses."
 sources:
   - name: MITRE CWE

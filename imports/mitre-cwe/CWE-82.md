@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-82
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The web application does not neutralize or incorrectly neutralizes scripting elements within attributes of HTML IMG tags, such as the src attribute."
 sources:
   - name: MITRE CWE
@@ -30,7 +30,7 @@ sources:
 
 The web application does not neutralize or incorrectly neutralizes scripting elements within attributes of HTML IMG tags, such as the src attribute.
 
-Attackers can embed XSS exploits into the values for IMG attributes (e.g. SRC) that is streamed and then executed in a victim's browser. Note that when the page is loaded into a user's browsers, the exploit will automatically execute.
+
 
 ## Common consequences
 

@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-58
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product contains a protection mechanism that restricts access to a long filename on a Windows operating system, but it does not properly restrict access to the equivalent short '8.3' filename."
 sources:
   - name: MITRE CWE

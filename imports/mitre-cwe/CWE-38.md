@@ -8,8 +8,8 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-38
-updated_at: 2026-08-14
-summary: "The product accepts input in the form of a backslash absolute path ('\absolute\pathname\here') without appropriate validation, which can allow an attacker to traverse the file system to unintended loc"
+updated_at: 2027-01-02
+summary: "The product accepts input in the form of a backslash absolute path ('\absolute\pathname\here') without appropriate neutralization."
 sources:
   - name: MITRE CWE
     url: https://cwe.mitre.org/data/definitions/38.html
@@ -28,7 +28,7 @@ sources:
 
 ## Description
 
-The product accepts input in the form of a backslash absolute path ('\absolute\pathname\here') without appropriate validation, which can allow an attacker to traverse the file system to unintended locations or access arbitrary files.
+The product accepts input in the form of a backslash absolute path ('\absolute\pathname\here') without appropriate neutralization.
 
 
 

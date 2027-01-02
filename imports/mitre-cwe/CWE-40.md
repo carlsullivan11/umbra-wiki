@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-40
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product accepts input that identifies a Windows UNC share ('\\UNC\share\name') that potentially redirects access to an unintended location or arbitrary file."
 sources:
   - name: MITRE CWE

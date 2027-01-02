@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-83
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product does not neutralize or incorrectly neutralizes 'javascript:' or other URIs from dangerous attributes within tags, such as onmouseover, onload, onerror, or style."
 sources:
   - name: MITRE CWE

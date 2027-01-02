@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-76
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product correctly neutralizes certain special elements, but it improperly neutralizes equivalent special elements."
 sources:
   - name: MITRE CWE

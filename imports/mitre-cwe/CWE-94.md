@@ -1,6 +1,6 @@
 ---
 slug: weakness/CWE-94
-title: "CWE-94 — Improper Control of Generation of Code ('Code Injection')"
+title: "CWE-94 — Improper Control of Generation of Code"
 page_type: weakness
 tags: [cwe, weakness, mitre]
 cwe_ids: [CWE-94]
@@ -8,14 +8,14 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-94
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product constructs all or part of a code segment using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could mod"
 sources:
   - name: MITRE CWE
     url: https://cwe.mitre.org/data/definitions/94.html
 ---
 
-# CWE-94: Improper Control of Generation of Code ('Code Injection')
+# CWE-94: Improper Control of Generation of Code
 
 **MITRE CWE weakness**
 

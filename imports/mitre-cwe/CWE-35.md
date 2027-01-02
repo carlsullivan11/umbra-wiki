@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-35
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product uses external input to construct a pathname that should be within a restricted directory, but it does not properly neutralize '.../...//' (doubled triple dot slash) sequences that can reso"
 sources:
   - name: MITRE CWE

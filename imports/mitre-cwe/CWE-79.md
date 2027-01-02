@@ -1,6 +1,6 @@
 ---
 slug: weakness/CWE-79
-title: "CWE-79 — Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')"
+title: "CWE-79 — Improper Neutralization of Input During Web Page Generation"
 page_type: weakness
 tags: [cwe, weakness, mitre]
 cwe_ids: [CWE-79]
@@ -8,14 +8,14 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-79
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product does not neutralize or incorrectly neutralizes user-controllable input before it is placed in output that is used as a web page that is served to other users."
 sources:
   - name: MITRE CWE
     url: https://cwe.mitre.org/data/definitions/79.html
 ---
 
-# CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')
+# CWE-79: Improper Neutralization of Input During Web Page Generation
 
 **MITRE CWE weakness**
 
@@ -30,7 +30,7 @@ sources:
 
 The product does not neutralize or incorrectly neutralizes user-controllable input before it is placed in output that is used as a web page that is served to other users.
 
-There are many variants of cross-site scripting, characterized by a variety of terms or involving different attack topologies. However, they all indicate the same fundamental weakness: improper neutralization of dangerous input between the adversary and a victim.
+
 
 ## Common consequences
 

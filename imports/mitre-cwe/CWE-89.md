@@ -1,6 +1,6 @@
 ---
 slug: weakness/CWE-89
-title: "CWE-89 — Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')"
+title: "CWE-89 — Improper Neutralization of Special Elements used in an SQL Command"
 page_type: weakness
 tags: [cwe, weakness, mitre]
 cwe_ids: [CWE-89]
@@ -8,14 +8,14 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-89
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product constructs all or part of an SQL command using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could mod"
 sources:
   - name: MITRE CWE
     url: https://cwe.mitre.org/data/definitions/89.html
 ---
 
-# CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')
+# CWE-89: Improper Neutralization of Special Elements used in an SQL Command
 
 **MITRE CWE weakness**
 

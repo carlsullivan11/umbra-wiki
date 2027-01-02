@@ -8,8 +8,8 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-5
-updated_at: 2026-08-14
-summary: "Information sent over a network can be compromised while in transit. An attacker may be able to read or modify the contents if the data are sent in plaintext or are weakly encrypted."
+updated_at: 2027-01-02
+summary: "The product uses J2EE with a configuration that transmits data without encryption."
 sources:
   - name: MITRE CWE
     url: https://cwe.mitre.org/data/definitions/5.html
@@ -28,7 +28,7 @@ sources:
 
 ## Description
 
-Information sent over a network can be compromised while in transit. An attacker may be able to read or modify the contents if the data are sent in plaintext or are weakly encrypted.
+The product uses J2EE with a configuration that transmits data without encryption.
 
 
 

@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-41
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product is vulnerable to file system contents disclosure through path equivalence. Path equivalence involves the use of special characters in file and directory names. The associated manipulations"
 sources:
   - name: MITRE CWE

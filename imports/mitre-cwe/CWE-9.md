@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-9
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "If elevated access rights are assigned to EJB methods, then an attacker can take advantage of the permissions to exploit the product."
 sources:
   - name: MITRE CWE

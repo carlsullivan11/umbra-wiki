@@ -1,6 +1,6 @@
 ---
 slug: weakness/CWE-91
-title: "CWE-91 — XML Injection (aka Blind XPath Injection)"
+title: "CWE-91 — XML Injection"
 page_type: weakness
 tags: [cwe, weakness, mitre]
 cwe_ids: [CWE-91]
@@ -8,14 +8,14 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-91
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product does not properly neutralize special elements that are used in XML, allowing attackers to modify the syntax, content, or commands of the XML before it is processed by an end system."
 sources:
   - name: MITRE CWE
     url: https://cwe.mitre.org/data/definitions/91.html
 ---
 
-# CWE-91: XML Injection (aka Blind XPath Injection)
+# CWE-91: XML Injection
 
 **MITRE CWE weakness**
 

@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-50
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product accepts path input in the form of multiple leading slash ('//multiple/leading/slash') without appropriate validation, which can lead to ambiguous path resolution and allow an attacker to t"
 sources:
   - name: MITRE CWE

@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-39
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product accepts input that contains a drive letter or Windows volume letter ('C:dirname') that potentially redirects access to an unintended location or arbitrary file."
 sources:
   - name: MITRE CWE

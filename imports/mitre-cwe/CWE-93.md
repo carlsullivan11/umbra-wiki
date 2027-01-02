@@ -1,6 +1,6 @@
 ---
 slug: weakness/CWE-93
-title: "CWE-93 — Improper Neutralization of CRLF Sequences ('CRLF Injection')"
+title: "CWE-93 — Improper Neutralization of CRLF Sequences"
 page_type: weakness
 tags: [cwe, weakness, mitre]
 cwe_ids: [CWE-93]
@@ -8,14 +8,14 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-93
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product uses CRLF (carriage return line feeds) as a special element, e.g. to separate lines or records, but it does not neutralize or incorrectly neutralizes CRLF sequences from inputs."
 sources:
   - name: MITRE CWE
     url: https://cwe.mitre.org/data/definitions/93.html
 ---
 
-# CWE-93: Improper Neutralization of CRLF Sequences ('CRLF Injection')
+# CWE-93: Improper Neutralization of CRLF Sequences
 
 **MITRE CWE weakness**
 

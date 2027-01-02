@@ -1,6 +1,6 @@
 ---
 slug: weakness/CWE-96
-title: "CWE-96 — Improper Neutralization of Directives in Statically Saved Code ('Static Code Injection')"
+title: "CWE-96 — Improper Neutralization of Directives in Statically Saved Code"
 page_type: weakness
 tags: [cwe, weakness, mitre]
 cwe_ids: [CWE-96]
@@ -8,14 +8,14 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-96
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product receives input from an upstream component, but it does not neutralize or incorrectly neutralizes code syntax before inserting the input into an executable resource, such as a library, conf"
 sources:
   - name: MITRE CWE
     url: https://cwe.mitre.org/data/definitions/96.html
 ---
 
-# CWE-96: Improper Neutralization of Directives in Statically Saved Code ('Static Code Injection')
+# CWE-96: Improper Neutralization of Directives in Statically Saved Code
 
 **MITRE CWE weakness**
 

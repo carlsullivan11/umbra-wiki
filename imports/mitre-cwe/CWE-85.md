@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-85
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The web application does not filter user-controlled input for executable script disguised using doubling of the involved characters."
 sources:
   - name: MITRE CWE

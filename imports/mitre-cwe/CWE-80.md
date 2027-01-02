@@ -1,6 +1,6 @@
 ---
 slug: weakness/CWE-80
-title: "CWE-80 — Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)"
+title: "CWE-80 — Improper Neutralization of Script-Related HTML Tags in a Web Page"
 page_type: weakness
 tags: [cwe, weakness, mitre]
 cwe_ids: [CWE-80]
@@ -8,14 +8,14 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-80
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product receives input from an upstream component, but it does not neutralize or incorrectly neutralizes special characters such as '<', '>', and '&' that could be interpreted as web-scripting ele"
 sources:
   - name: MITRE CWE
     url: https://cwe.mitre.org/data/definitions/80.html
 ---
 
-# CWE-80: Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS)
+# CWE-80: Improper Neutralization of Script-Related HTML Tags in a Web Page
 
 **MITRE CWE weakness**
 

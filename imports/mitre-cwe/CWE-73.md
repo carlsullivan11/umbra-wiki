@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-73
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product allows user input to control or influence paths or file names that are used in filesystem operations."
 sources:
   - name: MITRE CWE
@@ -30,11 +30,11 @@ sources:
 
 The product allows user input to control or influence paths or file names that are used in filesystem operations.
 
-This could allow an attacker to access or modify system files or other files that are critical to the application. Path manipulation errors occur when the following two conditions are met: 1. An attacker can specify a path used in an operation on the filesystem. 2. By specifying the resource, the attacker gains a capability that would not otherwise be permitted. For example, the program may give the attacker the ability to overwrite the specified file or run with a configuration controlled by the attacker.
+
 
 ## Common consequences
 
-- Integrity, Confidentiality: Read Files or Directories, Modify Files or Directories
+- Integrity, Confidentiality: Read Files or Directories
 - Integrity, Confidentiality, Availability: Modify Files or Directories, Execute Unauthorized Code or Commands
 - Availability: DoS: Crash, Exit, or Restart, DoS: Resource Consumption (Other)
 

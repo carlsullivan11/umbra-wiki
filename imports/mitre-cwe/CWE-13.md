@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-13
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "Storing a plaintext password in a configuration file allows anyone who can read the file access to the password-protected resource making them an easy target for attackers."
 sources:
   - name: MITRE CWE

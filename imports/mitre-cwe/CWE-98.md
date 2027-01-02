@@ -1,6 +1,6 @@
 ---
 slug: weakness/CWE-98
-title: "CWE-98 — Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion')"
+title: "CWE-98 — Improper Control of Filename for Include/Require Statement in PHP Program"
 page_type: weakness
 tags: [cwe, weakness, mitre]
 cwe_ids: [CWE-98]
@@ -8,14 +8,14 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-98
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The PHP application receives input from an upstream component, but it does not restrict or incorrectly restricts the input before its usage in 'require,' 'include,' or similar functions."
 sources:
   - name: MITRE CWE
     url: https://cwe.mitre.org/data/definitions/98.html
 ---
 
-# CWE-98: Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion')
+# CWE-98: Improper Control of Filename for Include/Require Statement in PHP Program
 
 **MITRE CWE weakness**
 
@@ -30,7 +30,7 @@ sources:
 
 The PHP application receives input from an upstream component, but it does not restrict or incorrectly restricts the input before its usage in "require," "include," or similar functions.
 
-In certain versions and configurations of PHP, this can allow an attacker to specify a URL to a remote location from which the product will obtain the code to execute. In other cases in association with path traversal, the attacker can specify a local file that may contain executable statements that can be parsed by PHP.
+
 
 ## Common consequences
 

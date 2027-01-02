@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-72
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product does not properly handle special paths that may identify the data or resource fork of a file on the HFS+ file system."
 sources:
   - name: MITRE CWE
@@ -30,11 +30,11 @@ sources:
 
 The product does not properly handle special paths that may identify the data or resource fork of a file on the HFS+ file system.
 
-If the product chooses actions to take based on the file name, then if an attacker provides the data or resource fork, the product may take unexpected actions. Further, if the product intends to restrict access to a file, then an attacker might still be able to bypass intended access restrictions by requesting the data or resource fork for that file.
+
 
 ## Common consequences
 
-- Confidentiality, Integrity: Read Files or Directories, Modify Files or Directories
+- Confidentiality, Integrity: Read Files or Directories, Modify Files or Directories, Bypass Protection Mechanism
 
 ## Mitigations
 

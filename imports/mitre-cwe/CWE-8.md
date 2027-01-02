@@ -8,8 +8,8 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-8
-updated_at: 2026-08-14
-summary: "When an application exposes a remote interface for an entity bean, it might also expose methods that get or set the bean's data. These methods could be leveraged to read sensitive information, or to c"
+updated_at: 2027-01-02
+summary: "The J2EE application exposes a remote interface for an entity bean, but it also exposes methods that get or set the bean's data."
 sources:
   - name: MITRE CWE
     url: https://cwe.mitre.org/data/definitions/8.html
@@ -28,7 +28,7 @@ sources:
 
 ## Description
 
-When an application exposes a remote interface for an entity bean, it might also expose methods that get or set the bean's data. These methods could be leveraged to read sensitive information, or to change data in ways that violate the application's expectations, potentially leading to other vulnerabilities.
+The J2EE application exposes a remote interface for an entity bean, but it also exposes methods that get or set the bean's data.
 
 
 

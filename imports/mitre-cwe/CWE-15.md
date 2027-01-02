@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-15
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "One or more system settings or configuration elements can be externally controlled by a user."
 sources:
   - name: MITRE CWE
@@ -30,7 +30,7 @@ sources:
 
 One or more system settings or configuration elements can be externally controlled by a user.
 
-Allowing external control of system settings can disrupt service or cause an application to behave in unexpected, and potentially malicious ways.
+
 
 ## Common consequences
 

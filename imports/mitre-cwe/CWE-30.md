@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-30
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product uses external input to construct a pathname that should be within a restricted directory, but it does not properly neutralize '\dir\..\filename' (leading backslash dot dot) sequences that "
 sources:
   - name: MITRE CWE
@@ -30,7 +30,7 @@ sources:
 
 The product uses external input to construct a pathname that should be within a restricted directory, but it does not properly neutralize '\dir\..\filename' (leading backslash dot dot) sequences that can resolve to a location that is outside of that directory.
 
-This allows attackers to traverse the file system to access files or directories that are outside of the restricted directory. This is similar to CWE-26, except using "\" instead of "/". The '\dir\..\filename' manipulation is useful for bypassing some path traversal protection schemes. Sometimes a program only checks for "..\" at the beginning of the input, so a "\..\" can bypass that check.
+
 
 ## Common consequences
 

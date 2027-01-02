@@ -8,8 +8,8 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-11
-updated_at: 2026-08-14
-summary: "Debugging messages help attackers learn about the system and plan a form of attack."
+updated_at: 2027-01-02
+summary: "The product has an ASP .NET component that contains a debug binary."
 sources:
   - name: MITRE CWE
     url: https://cwe.mitre.org/data/definitions/11.html
@@ -28,9 +28,9 @@ sources:
 
 ## Description
 
-Debugging messages help attackers learn about the system and plan a form of attack.
+The product has an ASP .NET component that contains a debug binary.
 
-ASP .NET applications can be configured to produce debug binaries. These binaries give detailed debugging messages and should not be used in production environments. Debug binaries are meant to be used in a development or testing environment and can pose a security risk if they are deployed to production.
+
 
 ## Common consequences
 

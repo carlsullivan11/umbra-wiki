@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-64
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product, when opening a file or directory, does not sufficiently handle when the file is a Windows shortcut (.LNK) whose target is outside of the intended control sphere. This could allow an attac"
 sources:
   - name: MITRE CWE

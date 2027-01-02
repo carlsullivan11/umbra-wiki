@@ -1,6 +1,6 @@
 ---
 slug: weakness/CWE-88
-title: "CWE-88 — Improper Neutralization of Argument Delimiters in a Command ('Argument Injection')"
+title: "CWE-88 — Improper Neutralization of Argument Delimiters in a Command"
 page_type: weakness
 tags: [cwe, weakness, mitre]
 cwe_ids: [CWE-88]
@@ -8,14 +8,14 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-88
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product constructs a string for a command to be executed by a separate component in another control sphere, but it does not properly delimit the intended arguments, options, or switches within tha"
 sources:
   - name: MITRE CWE
     url: https://cwe.mitre.org/data/definitions/88.html
 ---
 
-# CWE-88: Improper Neutralization of Argument Delimiters in a Command ('Argument Injection')
+# CWE-88: Improper Neutralization of Argument Delimiters in a Command
 
 **MITRE CWE weakness**
 
@@ -30,7 +30,7 @@ sources:
 
 The product constructs a string for a command to be executed by a separate component in another control sphere, but it does not properly delimit the intended arguments, options, or switches within that command string.
 
-When creating commands using interpolation into a string, developers may assume that only the arguments/options that they specify will be processed. This assumption may be even stronger when the programmer has encoded the command in a way that prevents separate commands from being provided maliciously, e.g. in the case of shell metacharacters. When constructing the command, the developer may use whitespace or other delimiters that are required to separate arguments when the command. However, if an attacker can provide an untrusted input that contains argument-separating delimiters, then the resulting command will have more arguments than intended by the developer. The attacker may then be able to change the behavior of the command. Depending on the functionality supported by the extraneous arguments, this may have security-relevant consequences.
+
 
 ## Common consequences
 

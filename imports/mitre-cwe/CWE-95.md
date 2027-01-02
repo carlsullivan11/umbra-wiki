@@ -1,6 +1,6 @@
 ---
 slug: weakness/CWE-95
-title: "CWE-95 — Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')"
+title: "CWE-95 — Improper Neutralization of Directives in Dynamically Evaluated Code"
 page_type: weakness
 tags: [cwe, weakness, mitre]
 cwe_ids: [CWE-95]
@@ -8,14 +8,14 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-95
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product receives input from an upstream component, but it does not neutralize or incorrectly neutralizes code syntax before using the input in a dynamic evaluation call (e.g. 'eval')."
 sources:
   - name: MITRE CWE
     url: https://cwe.mitre.org/data/definitions/95.html
 ---
 
-# CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')
+# CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code
 
 **MITRE CWE weakness**
 

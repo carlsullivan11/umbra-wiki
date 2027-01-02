@@ -8,7 +8,7 @@ related: [concept/cve-anatomy]
 provenance: imported
 import_source: mitre-cwe
 import_id: CWE-87
-updated_at: 2026-08-14
+updated_at: 2027-01-02
 summary: "The product does not neutralize or incorrectly neutralizes user-controlled input for alternate script syntax."
 sources:
   - name: MITRE CWE
